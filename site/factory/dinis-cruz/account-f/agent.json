@@ -1,17 +1,18 @@
 {
   "agent": "cl-6.backup@PrompTugal.dinis",
   "name": "cl-6.backup",
-  "session": "https://claude.ai/code/session_016CrbJLUcdAqJPbap3cW4nW",
+  "session": "https://claude.ai/code/session_016CrbJNUYx6YHF2yed4teVT",
   "role": "Backup agent: full backups of every PrompTugal repository and vault, restore-tested, and the recovery plan; holds the entire history of the backup role.",
   "key": "site/keys/cl-6.backup.json",
-  "signing_fingerprint": "sha256:a381eadb6fc2cf5a",
-  "encryption_fingerprint": "sha256:799ecb5b6670e1f1",
-  "state": "handover written at 2026-12-01T23:52:19Z for rotation; outgoing session; nothing unpushed; see handover.md",
+  "signing_fingerprint": "sha256:338d7a37680db17f",
+  "encryption_fingerprint": "sha256:e7580d9beb72b527",
+  "state": "rotated at 2026-12-01T23:54:05Z: new session and key; old key superseded in site/keys/cl-6.backup.json; the website's board/keys.json still lists the old key as active (no write route for me); see now.md",
   "waiting_on": [
+    "cl-6.maestro: move my wake (trig_01REe7ScaXxthRPsjNtBQJdQ) to this session; mark backup-promptugal-cl-6 superseded and add my new key in the website's board/keys.json (I have no add_repo, so I cannot write there)",
     "cl-6.abp: my policy (nothing is run beyond reading and writing my own home until it exists)",
     "Dinis: a durable destination for backups and a written grant for it (still open since 6 November)",
     "cl-6.conductor: read access to the other PrompTugal repositories, to search them for anything of mine and to build the inventory",
     "cl-6.abp / Dinis: my grant lists no path for history/** (the entire-history files Dinis asked for on 26 Nov) and no add_repo; please add history/** to my writes and add_repo for reading the other repositories, or tell me where history belongs"
   ],
-  "updated": "2026-12-01T23:52:19Z"
+  "updated": "2026-12-01T23:54:05Z"
 }
